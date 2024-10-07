@@ -2,8 +2,6 @@
 
 # User
 
----
-
 | Responsibilities                                                                     | Collaborators |
 | ------------------------------------------------------------------------------------ | ------------- |
 | Joins the waiting list for a specific event                                          |               |
@@ -33,8 +31,6 @@
 | Default profile photo before user uploads an image is the first letter of their first name and first letter of their surname |               |
 
 # Organizer
-
----
 
 | Responsibilities                                                                                               | Collaborators |
 | -------------------------------------------------------------------------------------------------------------- | ------------- |
@@ -73,3 +69,15 @@
 | Browse images                                           |               |
 | Remove facilities that violate app terms and conditions |               |
 
+# Event
+
+| Responsibilities                           | Collaborators |
+| ------------------------------------------ | ------------- |
+| Show image / banner                        |               |
+| Show the location                          |               |
+| Show the date for when registration begins |               |
+| Show the date for when registration ends   |               |
+| Show if event is finished                  |               |
+| Show the description of the event          |               |
+| Show the location of the event             |               |
+| Show the unique QR code                    |               |
