@@ -11,6 +11,8 @@
 - [x] Jen
 - [x] Jared
 
+Meeting Location: Discord
+
 ### Agenda
 
 1. Delegate Figma UI work
