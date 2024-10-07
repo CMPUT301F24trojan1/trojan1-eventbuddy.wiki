@@ -5,9 +5,9 @@
 ---
 
 - [x] Dric
-- [x] ]Fairuz
-- [x] ]Arib
-- [x] ]Madelaine
+- [x] Fairuz
+- [x] Arib
+- [x] Madelaine
 - [x] Jen
 - [x] Jared
 
