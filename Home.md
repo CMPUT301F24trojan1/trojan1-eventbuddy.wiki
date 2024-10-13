@@ -1,5 +1,3 @@
-# Home
-
 # Welcome to trojan1-eventbuddy wiki!
 
 
