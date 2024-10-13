@@ -1,4 +1,4 @@
-# Welcome to trojan1-eventbuddy wiki!
+# Welcome to eventbuddy wiki!
 
 
 # Members
