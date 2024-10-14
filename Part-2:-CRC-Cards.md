@@ -108,11 +108,11 @@
 
 # Notification
 
-| Responsibilities                                            | Collaborators          |
-| ----------------------------------------------------------- | ---------------------- |
-| Notify entrants about the event they registered             | User, Event            |
-| Send notification to Organizers when event capacity is full | Event, Organizer       |
-| Notify users new events                                     | User, Event            |
-| Notify users for modified event information                 | User, Event, Organizer |
-| Notify users when event is finished                         | User, Event            |
+| Responsibilities                                            | Collaborators                 |
+| ----------------------------------------------------------- | ----------------------------- |
+| Notify entrants about the event they registered             | User, Event, Admin            |
+| Send notification to Organizers when event capacity is full | Event, Organizer              |
+| Notify users new events                                     | User, Event                   |
+| Notify users for modified event information                 | User, Event, Organizer, Admin |
+| Notify users when event is finished                         | User, Event                   |
 
