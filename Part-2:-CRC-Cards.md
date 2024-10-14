@@ -106,6 +106,10 @@
 | Remove Events              | Events        |
 | Add QR Code                | Event         |
 | Remove QR Code             | Event         |
+| Query Users                | User          |
+| Query Admins               | Admin         |
+| Query Organizers           | Organizer     |
+| Query Events               | Events        |
 
 # Notification
 
