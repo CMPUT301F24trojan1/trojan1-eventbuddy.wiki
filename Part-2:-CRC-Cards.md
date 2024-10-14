@@ -71,25 +71,26 @@
 
 # Event
 
-| Responsibilities                   | Collaborators |
-| ---------------------------------- | ------------- |
-| Store event name                   | Organizer     |
-| Store event location               | Organizer     |
-| Store event date                   | Organizer     |
-| Store event description            | Organizer     |
-| Store days left to register        | Organizer     |
-| Store unique QR code for the event | Organizer     |
+| Responsibilities                                   | Collaborators |
+| -------------------------------------------------- | ------------- |
+| Store event name                                   | Organizer     |
+| Store event location                               | Organizer     |
+| Store event date                                   | Organizer     |
+| Store event description                            | Organizer     |
+| Store days left to register                        | Organizer     |
+| Store unique QR code for the event                 | Organizer     |
+| Manages random raffle to pick users who registered | User          |
 
 # EventEditActivity
 
-| Responsibilities                                   | Collaborators |
-| -------------------------------------------------- | ------------- |
-| Edit event name                                    | Organizer     |
-| Edit event location                                | Organizer     |
-| Edit event date                                    | Organizer     |
-| Edit event description                             | Organizer     |
-| Edit duration for days left to register            | Organizer     |
-| Manages random raffle to pick users who registered | User          |
+| Responsibilities                        | Collaborators |
+| --------------------------------------- | ------------- |
+| extends event class                     | Event         |
+| Edit event name                         | Event         |
+| Edit event location                     | Event         |
+| Edit event date                         | Event         |
+| Edit event description                  | Event         |
+| Edit duration for days left to register | Event         |
 
 # DatabaseFirestore
 
@@ -105,10 +106,6 @@
 | Remove Events              | Events        |
 | Add QR Code                | Event         |
 | Remove QR Code             | Event         |
-| Query Users                | User          |
-| Query Admins               | Admin         |
-| Query Organizers           | Organizer     |
-| Query Events               | Events        |
 
 # Notification
 
