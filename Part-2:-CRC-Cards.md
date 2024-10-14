@@ -20,7 +20,7 @@
 | Declines invitation                                                                  | Event         |
 | Get a chance to be chosen from the waiting list if another user declines to regsiter | Event         |
 
-### UserEditProfileActivity
+# UserEditProfileActivity
 
 | Responsibilities                                                                                                             | Collaborators |
 | ---------------------------------------------------------------------------------------------------------------------------- | ------------- |
