@@ -103,7 +103,10 @@ Breakdown of what tasks could look like
    - **US 02.05.02**: Implement backend logic to sample a specified number of attendees from the waiting list.
    - **US 02.05.03**: Create APIs for replacing a previously selected entrant when an applicant cancels or rejects an invitation.
 
-### Suggested Implementation Order (Frontend and Backend Combined)
+***
+
+
+### Possible Implementation Order (Frontend and Backend Combined)
 
 #### **Frontend Implementation Order**:
 1. **User Authentication (Entrant)**:
