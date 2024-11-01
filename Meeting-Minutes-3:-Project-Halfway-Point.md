@@ -33,13 +33,14 @@ Location: CMPUT 301 Lab D03.
    - Arib and Dric are currently in progress of modifying the figma layout to better represent how our app functions.
 5. Regarding Jen's concerns about creating Event Array Adapter:
    - Concerns are addressed by deciding Arib and Fairuz modify the Figma so there is an accurate representation for Jen to complete her tasks, ensuring the tasks will be worked on without having to constantly redo.
+6. Discussed specifications about QR Code implementation.
 
    # Tasks
 
    We have decided to delegate work in between ourselves.
 
-   - Dric is working on QR Code
-   - Arib and Fairuz are working on modifying the figma to better accurately represent how our app functions
+   - Dric: QR Code implementation
+   - Arib and Fairuz: modifying the figma to better accurately represent how our app functions and fixing minor errors regarding Frontend.
    - Jen: Event class, Event Array Adapter, Notification and Admin classes (and related classes to these models)
    - Madelaine: Continued small updates to user, Entrant class, Facility and Organizer model classes (plus related classes to it if need be)
 
