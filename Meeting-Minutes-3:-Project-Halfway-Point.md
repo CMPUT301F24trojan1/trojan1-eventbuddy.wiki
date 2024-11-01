@@ -8,6 +8,7 @@
 - [x] Madelaine
 
 Location: CMPUT 301 Lab D03.
+Date: October 31, 2024
 
 # What did we talk about?
 
