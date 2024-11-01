@@ -12,17 +12,27 @@ Location: CMPUT 301 Lab D03.
 # What did we talk about?
 
 1. Discuss where each of us are in our delegated tasks.
+   - Jen is finalizing Event class, and has concerns regarding creating Event Array adapters.
+   - Discussed with Bruce about our roles.
+      - Dric: Fullstack
+      - Arib and Fairuz: Frontend
+      - Jared: Database and backend
+      - Madelaine: Backend
+      - Jen: Backend
+
 2. Discuss with Bruce questions regarding our project
    - Asked questions about the grading scheme, ensuring we do not miss anything.
    - Asked about the scope about how much we are suppose to do for part 3
       - Answer: 50% of User stories.
    - Discussed with the TA about our current discussion about modifying how a user enters and opens the app
       - Verified by Bruce that the user enters the app by scanning a QR Code
-1. Questions related to Events:
+3. Questions related to Events:
    - Cleared up confusion about which person is able to browse events
       - Only admins can browse all events, as per eclass discussion.
-1. Dicussed that the current figma is not an accurate representation of how our app should operate.
-   - Arib and Dric are currently in progress of modifying the figma layout to better represent how our app functions
+4. Discussed that the current figma is not an accurate representation of how our app should operate.
+   - Arib and Dric are currently in progress of modifying the figma layout to better represent how our app functions.
+5. Regarding Jen's concerns about creating Event Array Adapter:
+   - Concerns are addressed by deciding Arib and Fairuz modify the Figma so there is an accurate representation for Jen to complete her tasks, ensuring the tasks will be worked on without having to constantly redo.
 
    # Tasks
 
