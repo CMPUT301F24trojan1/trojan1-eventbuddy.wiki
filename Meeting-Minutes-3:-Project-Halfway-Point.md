@@ -33,4 +33,4 @@ Location: CMPUT 301 Lab D03.
    - Jen: Event class, Event Array Adapter, Notification and Admin classes (and related classes to these models)
    - Madelaine: Continued small updates to user, Entrant class, Facility and Organizer model classes (plus related classes to it if need be)
 
-As a tem, we have agreed to meet outside lab hours to further discuss the project. Date, time and location TBD. We also have discord to communicate anytime for questions and clarifications.
+As a team, we have agreed to meet outside lab hours to further discuss the project. Date, time and location TBD. We also have discord to communicate anytime for questions and clarifications.
