@@ -12,14 +12,14 @@
 | jgourley | Jared-gourley     | Jared     |
 | mdalangi | madelainedalangin | Madelaine |
 
-# Meetings
+# Meeting Minutes
 
 - [October 06, 2024](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Meeting-Minutes-1:-Oct.-06,-2024)
 - [October 18, 2024](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Meeting-Minutes-2:-Oct.-18,-2024)
 - [October 31, 2024](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Meeting-Minutes-3:-Oct.-31,-2024)
 - [November 05, 2024](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Meeting-Minutes-4:-Nov.-05,-2024)
 
-# Scrum Meetings
+# Scrum Meeting Minutes
 
 - [November 05, 2024](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Scrum-Meeting-1:-Nov-05,-2024)
 
