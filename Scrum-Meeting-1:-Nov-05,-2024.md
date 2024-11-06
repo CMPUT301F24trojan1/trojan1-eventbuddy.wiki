@@ -1,7 +1,3 @@
-# 2024.11.05
-
-# Scrum Meeting: November 05, 2024
-
 # Attendees
 
 - [x] Arib
