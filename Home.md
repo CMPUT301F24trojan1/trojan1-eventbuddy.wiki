@@ -19,7 +19,7 @@
 - [October 31, 2024](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Meeting-Minutes-3:-Oct.-31,-2024)
 - [November 05, 2024](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Meeting-Minutes-4:-Nov.-05,-2024)
 
-#Scrum Meetings
+# Scrum Meetings
 
 - [November 05, 2024](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Scrum-Meeting-1:-Nov-05,-2024)
 
