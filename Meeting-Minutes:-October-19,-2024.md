@@ -1,6 +1,4 @@
-# 2024.10.19
-
-# Meeting Minutes: October 19
+# Meeting Minutes: October 19, 2024
 
 # Attendees
 
