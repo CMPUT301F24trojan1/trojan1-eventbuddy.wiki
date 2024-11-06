@@ -14,9 +14,9 @@
 
 # Meetings
 
-- [Meeting 1](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Meeting-Minutes-1:-October-06,-2024)
-- [Meeting 2](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Meeting-Minutes-2:-Project-Halfway-Point-Discussion)
-- [Meeting 3](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Meeting-Minutes-3:-Project-Halfway-Point)
+- [Meeting October 06, 2024](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Meeting-Minutes-1:-October-06,-2024)
+- [Meeting October 18, 2024](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Meeting-Minutes-2:-Project-Halfway-Point-Discussion)
+- [Meeting October 31, 2024](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Meeting-Minutes-3:-Project-Halfway-Point)
 
 # Project Milestones
 
