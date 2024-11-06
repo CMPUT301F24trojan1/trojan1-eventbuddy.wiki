@@ -1,5 +1,3 @@
-# Meeting Minutes: October 19, 2024
-
 # Attendees
 
 - [x] Jared
