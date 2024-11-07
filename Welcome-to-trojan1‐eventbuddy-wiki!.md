@@ -1,6 +1,3 @@
-# Welcome to eventbuddy wiki!
-
-
 # Members
 
 | CCID     | Github Username   | Name      |
