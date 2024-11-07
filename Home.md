@@ -22,6 +22,7 @@
 # Scrum Meeting Minutes
 
 - [November 05, 2024](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Scrum-Meeting-1:-Nov-05,-2024)
+- [November 06, 2024](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Scrum-Meeting-2:-Nov-06,-2024)
 
 # Project Milestones
 
