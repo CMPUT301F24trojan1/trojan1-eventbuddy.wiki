@@ -22,6 +22,9 @@
 - [November 05, 2024](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Scrum-Meeting-1:-Nov-05,-2024)
 - [November 06, 2024](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Scrum-Meeting-2:-Nov-06,-2024)
 
+# Sprint Meeting
+- [Sprint 1](https://github.com/orgs/CMPUT301F24trojan1/projects/1/views/7)
+
 # Project Milestones
 
 - Part 1:
