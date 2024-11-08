@@ -43,6 +43,7 @@ UI Flows (TA feedback incorporations)
    - [Admin Flow](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/blob/main/Admin%20Flow.png)
    - [Organizer Flow](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/blob/main/Organizer%20Flow.png)
    - [User Flow](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/blob/main/User%20Flow.png)
+   - [Javadocs](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/blob/main/doc/index.html)
 
 
 
