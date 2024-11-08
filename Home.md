@@ -37,4 +37,13 @@
    - [CRC Cards](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/wiki/Part-2:-CRC-Cards)
    - [Figma UI](https://www.figma.com/design/cQd0J3dO5WCukQTbPN5gDv/Trojans-Prototype?node-id=0-1&t=A1gWOLBCWz7wSuZX-1)
 
+- Part 3:
+UI Flows (TA feedback incorporations)
+   - [Overall Prototype View](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/blob/main/Overall%20Prototype%20View.png)
+   - [Admin Flow](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/blob/main/Admin%20Flow.png)
+   - [Organizer Flow](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/blob/main/Organizer%20Flow.png)
+   - [User Flow](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/blob/main/User%20Flow.png)
+
+
+
 
