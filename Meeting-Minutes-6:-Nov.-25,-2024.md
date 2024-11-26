@@ -33,7 +33,7 @@
 - View Pending List is in options
 - Dric is going to push to main because maps and location upload works successfully.
 
-# Tasks
+# Works Assigned
 
 We have decided in between ourselves to delagate tasks
 
