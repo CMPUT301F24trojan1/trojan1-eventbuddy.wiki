@@ -41,6 +41,7 @@ We have decided in between ourselves to delagate tasks
 - Arib and Fairuz: continue to update and modify UI
 - Madelaine: admin XMLs as current top priority.
    - Also tasked to continue to take meeting minutes, update UML and CRC cards before the final checkpoint deadline.
+   - After the admin xmls, will work on modifying app's UI.
 - Jared: database optimization and admin queries logic
 - Dric: work with Jared regarding admin queries logic and touch base with Madelaine's frontend XML progress.
 
