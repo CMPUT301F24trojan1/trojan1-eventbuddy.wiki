@@ -19,7 +19,7 @@
 
 ---
 
-- notifcations is now working
+- notifications is now working
 - maps is working
    - it updated with curent location (coordinates revealed in firebase lol)
       - emulator shows google headquarter coordinates.
