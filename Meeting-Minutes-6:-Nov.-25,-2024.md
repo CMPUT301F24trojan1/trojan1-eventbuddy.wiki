@@ -21,7 +21,7 @@
 
 - notifications is now working
 - maps is working
-   - it updated with curent location (coordinates revealed in firebase lol)
+   - it updated with current location (coordinates revealed in firebase lol)
       - emulator shows google headquarter coordinates.
 - Arib and Fairuz made updates to UI
 - we are keeping notifications always on for now.
