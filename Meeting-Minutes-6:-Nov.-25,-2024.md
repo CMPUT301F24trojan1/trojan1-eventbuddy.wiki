@@ -17,8 +17,6 @@
 
 # What happened and what was discussed
 
----
-
 - notifications is now working
 - maps is working
    - it updated with current location (coordinates revealed in firebase lol)
