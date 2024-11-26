@@ -15,7 +15,7 @@
 
 **Location:** Discord
 
-# What was discussed
+# What happened and what was discussed
 
 ---
 
