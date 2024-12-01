@@ -1,32 +1,32 @@
 # AdminEventArrayAdapter
 
-| Responsibilities                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Collaborators                                |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
-| \- Stores a list of all events created on the app<br>- Stores event name for each of all events created on the app<br>- Store event location for each of all events created on the app<br>- Store event date for each of all events created on the app<br>- Stores event description for each of all events created on the app<br>- Stores event facility for each of all events created on the app<br>- Stores days left to register for each of all events created on the app<br>- Stores total spots for each of all events created on the app<br>- Stores number of available spots left for each of all events created on the app | Event, AdminActivity, Admin, Organizer, User |
+| Responsibilities                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Collaborators                                |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
+| \- Displays a list of all events created on the app<br>- Displays event name for each of all events created on the app<br>- Displays event location for each of all events created on the app<br>- Displays event date for each of all events created on the app<br>- Displays event description for each of all events created on the app<br>- Displays event facility for each of all events created on the app<br>- Displays days left to register for each of all events created on the app<br>- Displays total spots for each of all events created on the app<br>- Stores number of available spots left for each of all events created on the app | Event, AdminActivity, Admin, Organizer, User |
 
 # AdminFacilitiesArrayAdapter
 
-| Responsibilities                                                                                                                                                                                                                                              | Collaborators                                             |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-| \- Stores a list of all facilities created on the app<br>- Store facility name for each of all facilities created on the app<br>- Store location for each of all facilities created on the app<br>- Store owner for each of all facilities created on the app | Organizer, Facility, Admin, AdminFacilitiesActivity, User |
+| Responsibilities                                                                                                                                                                                                                                                        | Collaborators                                             |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| \- Displays a list of all facilities created on the app<br>- Display facility name for each of all facilities created on the app<br>- Displays location for each of all facilities created on the app<br>- Displays owner for each of all facilities created on the app | Organizer, Facility, Admin, AdminFacilitiesActivity, User |
 
 # AdminImagesArrayAdapter
 
-| Responsibilities                             | Collaborators                                                    |
-| -------------------------------------------- | ---------------------------------------------------------------- |
-| \- Stores all the images uploaded on the app | Organizer, Admin, Entrant, User, Facility, FacilitySetupFragment |
+| Responsibilities                               | Collaborators                                                    |
+| ---------------------------------------------- | ---------------------------------------------------------------- |
+| \- Displays all the images uploaded on the app | Organizer, Admin, Entrant, User, Facility, FacilitySetupFragment |
 
 # AdminQRArrayAdapter
 
-| Responsibilities                                                                                                | Collaborators                            |
-| --------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
-| \- Stores all the QR Code created on the app<br>- Stores event name for each of all QR codes created on the app | Event, Organizer, Admin, AdminQRActivity |
+| Responsibilities                                                                                                    | Collaborators                            |
+| ------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
+| \- Displays all the QR Code created on the app<br>- Displays event name for each of all QR codes created on the app | Event, Organizer, Admin, AdminQRActivity |
 
 # AdminUsersArrayAdapter
 
-| Responsibilities                                                                                                                                                                                                                                                                                                      | Collaborators                                                        |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| \- Stores all the users registered on the app<br>- Stores first name for each of all users registered on the app<br>- Stores last name for each of all users registered on the app<br>- Stores email for each of all users registered on the app<br>- Stores phone number for each of all users registered on the app | User, Organizer, Admin, Entrant, AdminUsersActivity, ProfileActivity |
+| Responsibilities                                                                                                                                                                                                                                                                                                                | Collaborators                                                        |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| \- Displays all the users registered on the app<br>- Displays first name for each of all users registered on the app<br>- Displays last name for each of all users registered on the app<br>- Displays email for each of all users registered on the app<br>- Displays phone number for each of all users registered on the app | User, Organizer, Admin, Entrant, AdminUsersActivity, ProfileActivity |
 
 # BitmapGenerator
 
@@ -36,9 +36,9 @@
 
 # EventArrayAdapter
 
-| Responsibilities                                                                                                                             | Collaborators                                                                                                                   |
-| -------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| \- Stores event name<br>- Stores Event description<br>- Stores event photo uploaded by Organizer<br>- Stores pending notification to entrant | Event, EventEditFragment, EventDetailsFragment, PhotoPicker, Organizer, User, Entrant, Notification, NotificationSenderFragment |
+| Responsibilities                                                                                                                                     | Collaborators                                                                                                                   |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| \- Displays event name<br>- Displays Event description<br>- Displays event photo uploaded by Organizer<br>- Displays pending notification to entrant | Event, EventEditFragment, EventDetailsFragment, PhotoPicker, Organizer, User, Entrant, Notification, NotificationSenderFragment |
 
 # PhotoPicker
 
@@ -48,15 +48,15 @@
 
 # SlidePagerAdapter
 
-| Responsibilities                     | Collaborators |
-| ------------------------------------ | ------------- |
-| idk what this is someone pls explain |               |
+| Responsibilities                          | Collaborators            |
+| ----------------------------------------- | ------------------------ |
+| \- Displays QR Code Scanning instructions | InstructionSlideFragment |
 
 # WaitlistAdapter
 
-| Responsibilities                                                                                                                                                                                                       | Collaborators                                                         |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| \- Stores entrant's first name<br>- Stores entrant's last name<br>- Stores entrant's Device ID<br>- Stores entrant's profile photo<br>- Stores event name<br>- Enables organizer to cancel an entrant from their event | User, Entrant, Event, EventDetailsFragment, ProfileActivity, Database |
+| Responsibilities                                                                                                                                                                                                                | Collaborators                                                         |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| \- Displays entrant's first name<br>- Displaysentrant's last name<br>- Displays entrant's Device ID<br>- Displays entrant's profile photo<br>- Displays event name<br>- Enables organizer to cancel an entrant from their event | User, Entrant, Event, EventDetailsFragment, ProfileActivity, Database |
 
 # EntrantEventOptionsDialogFragment
 
@@ -114,9 +114,9 @@
 
 # InstuctionSlideFragment
 
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-|                  |               |
+| Responsibilities                          | Collaborators     |
+| ----------------------------------------- | ----------------- |
+| \- Displays QR Code Scanning Instructions | SlidePagerAdapter |
 
 # MarkedMapFragment
 
@@ -129,11 +129,6 @@
 | Responsibilities                                                                                                                                                                                                                                                                   | Collaborators                                                                  |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
 | \- Sends notification to users in current waitlist of an event<br>- Sends notification to entrants that are invited to participate to the event<br>- Sends notification to entrants enrolled to an event<br>- Sends notification to entrants who have been cancelled from an event | User, Entrant, Organizer, EventEditFragment, EventOptionsDialogFragment, Event |
-
-
-
-
-
 
 
 # User
