@@ -56,7 +56,7 @@
 
 | Responsibilities                                                                                                                                                                                                                | Collaborators                                                         |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| \- Displays entrant's first name<br>- Displaysentrant's last name<br>- Displays entrant's Device ID<br>- Displays entrant's profile photo<br>- Displays event name<br>- Enables organizer to cancel an entrant from their event | User, Entrant, Event, EventDetailsFragment, ProfileActivity, Database |
+| \- Displays entrant's first name<br>- Displays entrant's last name<br>- Displays entrant's Device ID<br>- Displays entrant's profile photo<br>- Displays event name<br>- Enables organizer to cancel an entrant from their event | User, Entrant, Event, EventDetailsFragment, ProfileActivity, Database |
 
 # EntrantEventOptionsDialogFragment
 
