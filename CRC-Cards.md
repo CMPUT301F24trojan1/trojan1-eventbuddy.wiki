@@ -377,7 +377,7 @@ everything above as of dec 1 22:26
 | Responsibilities                      | Collaborators          |
 | ------------------------------------- | ---------------------- |
 | Helps device camera to detect QR Code | QRActivity, QRCodeUtil |
-
+| Helps with debugging purposes.        | QRActivity, QRCodeUtil |
 # MainActivity
 
 | Responsibilities                                                                  | Collaborators                                                     |
