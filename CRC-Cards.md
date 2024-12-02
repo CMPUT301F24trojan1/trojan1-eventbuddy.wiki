@@ -1,80 +1,132 @@
 # AdminEventArrayAdapter
 
-| Responsibilities                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Collaborators                                |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
-| \- Displays a list of all events created on the app<br>- Displays event name for each of all events created on the app<br>- Displays event location for each of all events created on the app<br>- Displays event date for each of all events created on the app<br>- Displays event description for each of all events created on the app<br>- Displays event facility for each of all events created on the app<br>- Displays days left to register for each of all events created on the app<br>- Displays total spots for each of all events created on the app<br>- Stores number of available spots left for each of all events created on the app | Event, AdminActivity, Admin, Organizer, User |
+| Responsibilities                                                                  | Collaborators                  |
+| --------------------------------------------------------------------------------- | ------------------------------ |
+| Displays a list of all events created on the app                                  | Event, AdminActivity           |
+| Displays event name for each of all events created on the app                     | Event, AdminActivity           |
+| Displays event location for each of all events created on the app                 | Event, AdminActivity, Facility |
+| Displays event date for each of all events created on the app                     | Event, AdminActivity           |
+| Displays event description for each of all events created on the app              | Event, AdminActivity           |
+| Displays event facility for each of all events created on the app                 | Event, AdminActivity, Facility |
+| Displays days left to register for each of all events created on the app          | Event, AdminActivity           |
+| Displays total spots for each of all events created on the app                    | Event, AdminActivity           |
+| Displays number of available spots left for each of all events created on the app | Event, AdminActivity           |
+| Displays event image card                                                         | Event, AdminActivity           |
+| Allows admin to leave admin view with a button                                    | Admin                          |
 
 # AdminFacilitiesArrayAdapter
 
-| Responsibilities                                                                                                                                                                                                                                                        | Collaborators                                             |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-| \- Displays a list of all facilities created on the app<br>- Display facility name for each of all facilities created on the app<br>- Displays location for each of all facilities created on the app<br>- Displays owner for each of all facilities created on the app | Organizer, Facility, Admin, AdminFacilitiesActivity, User |
+| Responsibilities                                                | Collaborators                              |
+| --------------------------------------------------------------- | ------------------------------------------ |
+| Displays a list of all facilities created on the app            | Facility, AdminFacilityActivity            |
+| Display facility name for each of all facilities                | Facility, AdminFacilityActivity            |
+| Displays location for each of all facilities created on the app | Facility, AdminFacilityActivity            |
+| Displays owner for each of all facilities created on the app    | Facility, AdminFacilityActivity, Organizer |
 
 # AdminImagesArrayAdapter
 
-| Responsibilities                               | Collaborators                                                    |
-| ---------------------------------------------- | ---------------------------------------------------------------- |
-| \- Displays all the images uploaded on the app | Organizer, Admin, Entrant, User, Facility, FacilitySetupFragment |
+| Responsibilities                            | Collaborators                                                              |
+| ------------------------------------------- | -------------------------------------------------------------------------- |
+| Displays all the images uploaded on the app | Organizer<br>Admin<br>Entrant<br>User<br>Facility<br>FacilitySetupFragment |
 
 # AdminQRArrayAdapter
 
-| Responsibilities                                                                                                    | Collaborators                            |
-| ------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
-| \- Displays all the QR Code created on the app<br>- Displays event name for each of all QR codes created on the app | Event, Organizer, Admin, AdminQRActivity |
+| Responsibilities                                                | Collaborators |
+| --------------------------------------------------------------- | ------------- |
+| Displays all the QR Code created on the app                     | Event         |
+| Displays event name for each of all QR codes created on the app | Event         |
 
 # AdminUsersArrayAdapter
 
-| Responsibilities                                                                                                                                                                                                                                                                                                                | Collaborators                                                        |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| \- Displays all the users registered on the app<br>- Displays first name for each of all users registered on the app<br>- Displays last name for each of all users registered on the app<br>- Displays email for each of all users registered on the app<br>- Displays phone number for each of all users registered on the app | User, Organizer, Admin, Entrant, AdminUsersActivity, ProfileActivity |
+| Responsibilities                                                  | Collaborators            |
+| ----------------------------------------------------------------- | ------------------------ |
+| Displays all the users registered on the app                      | User, AdminUsersActivity |
+| Displays first name for each of all users registered on the app   | User, AdminUsersActivity |
+| Displays last name for each of all users registered on the app    | User, AdminUsersActivity |
+| Displays email for each of all users registered on the app        | User, AdminUsersActivity |
+| Displays phone number for each of all users registered on the app | User, AdminUsersActivity |
 
 # BitmapGenerator
 
-| Responsibilities                                                                                                                                           | Collaborators                              |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
-| \- Generates a deterministic color based on user's deviceID<br>- Generates a personalized profile photo of a user<br>- Applies color filters to the bitmap | \- User, Organizer, Admin, ProfileFragment |
+| Responsibilities                                                                        | Collaborators         |
+| --------------------------------------------------------------------------------------- | --------------------- |
+| Generates a deterministic color based on user's deviceID                                | User, ProfileFragment |
+| Generates a personalized profile photo of a user<br>Applies color filters to the bitmap | User, ProfileFragment |
 
 # EventArrayAdapter
 
-| Responsibilities                                                                                                                                     | Collaborators                                                                                                                   |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| \- Displays event name<br>- Displays Event description<br>- Displays event photo uploaded by Organizer<br>- Displays pending notification to entrant | Event, EventEditFragment, EventDetailsFragment, PhotoPicker, Organizer, User, Entrant, Notification, NotificationSenderFragment |
+| Responsibilities                           | Collaborators              |
+| ------------------------------------------ | -------------------------- |
+| Displays event name                        | Event, Organizer           |
+| Displays Event description                 | Event, Organizer           |
+| Displays event photo uploaded by Organizer | Event, Organizer           |
+| Displays pending notification to entrant   | Event, Organizer           |
+| Displays facility of event                 | Event, Organizer, Facility |
 
 # PhotoPicker
 
-| Responsibilities                                                                                                                                                       | Collaborators                                                                                                   |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| \- Open User's photo library on their device<br>- Enables users to select a photo from their photo library in their device<br>- Enables users to upload selected photo | User, Entrant, Organizer, Admin, ProfileActivity, EventEditFragment, CreateEventFragment, FacilitySetupFragment |
+| Responsibilities                                                         | Collaborators                                                                  |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------------------ |
+| Open User's photo library on their device                                | User, Entrant, Organizer                                                       |
+| Enables users to select a photo from their photo library in their device | ProfileActivity, EventEditFragment, CreateEventFragment, FacilitySetupFragment |
+| Enables users to upload selected photo                                   | PhotoPicker, User                                                              |
 
 # SlidePagerAdapter
 
-| Responsibilities                          | Collaborators            |
-| ----------------------------------------- | ------------------------ |
-| \- Displays QR Code Scanning instructions | InstructionSlideFragment |
+| Responsibilities                       | Collaborators            |
+| -------------------------------------- | ------------------------ |
+| Displays QR Code Scanning instructions | InstructionSlideFragment |
 
 # WaitlistAdapter
 
-| Responsibilities                                                                                                                                                                                                                | Collaborators                                                         |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| \- Displays entrant's first name<br>- Displays entrant's last name<br>- Displays entrant's Device ID<br>- Displays entrant's profile photo<br>- Displays event name<br>- Enables organizer to cancel an entrant from their event | User, Entrant, Event, EventDetailsFragment, ProfileActivity, Database |
+| Responsibilities                                        | Collaborators                                                         |
+| ------------------------------------------------------- | --------------------------------------------------------------------- |
+| Displays entrant's first name                           | User, Entrant, Event, EventDetailsFragment, ProfileActivity, Database |
+| Displaysentrant's last name                             | User, Entrant, Event, EventDetailsFragment, ProfileActivity, Database |
+| Displays entrant's Device ID                            | User, Entrant, Event, EventDetailsFragment, ProfileActivity, Database |
+| Displays entrant's profile photo                        | User, Entrant, Event, EventDetailsFragment, ProfileActivity, Database |
+| Displays event name                                     | Event                                                                 |
+| Enables organizer to cancel an entrant from their event | User, Entrant, Event, EventDetailsFragment, Database                  |
 
 # EntrantEventOptionsDialogFragment
 
-| Responsibilities                                                                                               | Collaborators                                                                   |
-| -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
-| \- Enables entrants to manage event options<br>- Retrieves event details<br>- Displays entrant's event options | Entrant, Event, EventDetailsAdapter, EventsFragment, EventDetailsDialogFragment |
+| Responsibilities                         | Collaborators                                                                   |
+| ---------------------------------------- | ------------------------------------------------------------------------------- |
+| Enables entrants to manage event options | Entrant, Event, EventDetailsAdapter, EventsFragment, EventDetailsDialogFragment |
+| Retrieves event details                  | Entrant, Event, EventDetailsAdapter, EventsFragment, EventDetailsDialogFragment |
+| Displays entrant's event options         | Entrant, Event, EventDetailsAdapter, EventsFragment, EventDetailsDialogFragment |
+
+---
+
+everything above as of dec 1 22:26
 
 # EventDetailsDialogFragment
 
-| Responsibilities                                                                                                                                                                                                                                                                                                                                                | Collaborators                                                                           |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| \- Enables entrant to join an event's waitlist<br>- Stores entrant details in event's waitlist<br>- Adds event entrant registered in to entrant's waitlisted events<br>- Validates event correctly saved to database<br>- Validates entrant correctly saved to database<br>- Populates event details<br>- Missing event details are displayed in default values | User, Entrant, WaitlistFragment, EventArrayAdapter, EventsFragment, CreateEventFragment |
+| Responsibilities                                                | Collaborators                                                                           |
+| --------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| Enables entrant to join an event's waitlist                     | User, Entrant, WaitlistFragment, EventArrayAdapter, EventsFragment, CreateEventFragment |
+| Stores entrant details in event's waitlist                      | User, Entrant, WaitlistFragment, EventArrayAdapter, EventsFragment, CreateEventFragment |
+| Adds event entrant registered in to entrant's waitlisted events | User, Entrant, WaitlistFragment                                                         |
+| Validates event correctly saved to database                     | Event, Database                                                                         |
+| Validates entrant correctly saved to database                   | User, Entrant, Database                                                                 |
+| Populates event details                                         | EventDetailsFragment, EventsFragment                                                    |
+| Missing event details are displayed in default values           | EventDetailsFragment, EventsFragment                                                    |
 
 # FacilitySetupFragment
 
-| Responsibilities                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | Collaborators                                                                                               |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| \- Creates a new facility<br>- Allows organizer to input facility name<br>- Allows organizer to input facility address<br>- Allows organizer to upload an image for the facility<br>- Allows organizer to edit facility name<br>- Allows organizer to edit facility address<br>- Allows organizer to change the uploaded image for the facility<br>- Sets up UI interface for organizer to manage facility details<br>- Queries entrant to become an organizer<br>- Stores facility data into the database<br>- Stores facility details to organizer | Event, EventEditFragment, EventDetailsFragment, Organizer, Facility, PhotoPicker, ProfileActivity, Database |
+| Responsibilities                                               | Collaborators                                                                            |
+| -------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| Creates a new facility                                         | Event, EventDetailsFragment, Organizer, Facility, PhotoPicker, ProfileActivity, Database |
+| Allows organizer to input facility name                        | Organizer, Facility                                                                      |
+| Allows organizer to input facility address                     | Organizer, Facility                                                                      |
+| Allows organizer to upload an image for the facility           | Organizer, Facility, PhotoPicker                                                         |
+| Allows organizer to edit facility name                         | Organizer, Facility                                                                      |
+| Allows organizer to edit facility address                      | Organizer, Facility                                                                      |
+| Allows organizer to change the uploaded image for the facility | Organizer, Facility, PhotoPicker                                                         |
+| Sets up UI interface for organizer to manage facility details  | Event, Facility                                                                          |
+| Queries entrant to become an organizer                         | Entrant, Organizer, Database                                                             |
+| Stores facility data into the database                         | Facility, Database                                                                       |
+| Stores facility details to organizer                           | Facility, Organizer                                                                      |
 
 # CreateEventFragment
 
@@ -84,9 +136,9 @@
 
 # EventOptionsDialogFragment
 
-| Responsibilities                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                | Collaborators                                                                                                                                                                                                                                                         |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| \- Provides options for an event<br>- Sends an announcement to entrants<br>- Sends an announcement to entrants selected to participate in event<br>- Stores attendees<br>- Stores event's map<br>- Stores check-in code<br>- Stores pending list<br>- Stores waitlist<br>- Stores enrolled entrants<br>- Stores cancelled users<br>- initiates lottery<br>- Stores selected entrants after lottery<br>- Updates pending list with selected entrants<br>- Displays selected entrants/winners<br>- Updates events page UI for selected entrants<br>- Generates QR Code for the event<br>- Hashes event ID<br>- uploads QR Hash to database<br>- uploads hashed event ID to database<br>- Creates an image view of QR Code<br>- Stores event's current QR Code<br>- Generates event code<br>- Generates QR Code bitmap<br>- deletes an event<br>- Displays event location on a map | Event, EventDetailsFragment, EventEditFragment, Organizer, Entrant, User, EventsFragment, Notification, MyFirebaseMessagingService, ProfileFragment, QRCodeUtil, QRHelpFragment, WaitlistFragment, MarkedMapFragment, NotificationSenderFragment, CreateEventFragment |
+| Responsibilities                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                | Collaborators                                                                                                                                                                                                                                                         |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| \- Provides options for an event<br>- Sends an announcement to entrants<br>- Sends an announcement to entrants selected to participate in event<br>- Displays attendees<br>- Displays event's map<br>- Displays check-in code<br>- Displays pending list<br>- Displays waitlist<br>- Displays enrolled entrants<br>- Displays cancelled users<br>- initiates lottery<br>- Displays selected entrants after lottery<br>- Updates pending list with selected entrants<br>- Displays selected entrants/winners<br>- Updates events page UI for selected entrants<br>- Generates QR Code for the event<br>- Hashes event ID<br>- uploads QR Hash to database<br>- uploads hashed event ID to database<br>- Creates an image view of QR Code<br>- Stores event's current QR Code<br>- Generates event code<br>- Generates QR Code bitmap<br>- deletes an event<br>- Displays event location on a map | Event, EventDetailsFragment, EventEditFragment, Organizer, Entrant, User, EventsFragment, Notification, MyFirebaseMessagingService, ProfileFragment, QRCodeUtil, QRHelpFragment, WaitlistFragment, MarkedMapFragment, NotificationSenderFragment, CreateEventFragment |
 
 # EmptyEventsFragment
 
@@ -99,12 +151,6 @@
 | Responsibilities                                                                                                                                                                                                                                                                                                                                                                                                                     | Collaborators                                                                        |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
 | \- Displays event details to an entrant according to their status (Chosen or not).<br>- Allows entrant to join event's waitlist<br>- Allows entrant to leave event's waitlist<br>- Validate event in database<br>- Validate entrant in database<br>- Displays dialogue box that the entrant successfully left an event's waitlist<br>- Displays dialogue box confirming that entrant has successfully joined an event's waiting list | User, Entrant, WaitlistAdapter, WaitlistFragment, Event, Database, EventEditFragment |
-
-# EventEditFragment
-
-| Responsibilities                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Collaborators                                                                                                                                                                     |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| \- Displays UI components to edit event details<br>- Allows organizer to edit event name<br>- Allows organizer to edit event date<br>- Allows organizer to edit event description<br>- Allows organizer to edit spots available<br>- Allows organizer to edit waitlist capacity<br>- Allows organizer to edit when registration opens<br>- Allows organizer to edit when registration closes<br>- Allows organizer to edit event price<br>- Allows organizer to edit event start date<br>- Allows organizer to edit event end date<br>- Allows organizer to edit uploaded image<br>- Upload event details to the database<br>- Ensures all details are correctly input by the organizer<br>- Sends announcement to users regarding updated event details | Entrant, Organizer, PhotoPicker, Database, Event, EventDetailsFragment, EventOptionsDialogFragment, Database, Notifcation, NotificationSenderFragment, MyFirebaseMessagingService |
 
 # EventsFragment
 
@@ -130,141 +176,276 @@
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
 | \- Sends notification to users in current waitlist of an event<br>- Sends notification to entrants that are invited to participate to the event<br>- Sends notification to entrants enrolled to an event<br>- Sends notification to entrants who have been cancelled from an event | User, Entrant, Organizer, EventEditFragment, EventOptionsDialogFragment, Event |
 
+# WaitlistFragment
 
-# User
-
-| Responsibilities                                                                     | Collaborators       |
-| ------------------------------------------------------------------------------------ | ------------------- |
-| Joins the waiting list for a specific event                                          | Event               |
-| Unjoins a waiting list for a specific event                                          | Event               |
-| Provides personal information such as name, email, optional mobile number            | Admin               |
-| View event details                                                                   | Event               |
-| Joins a waiting list for a specific event                                            | Event               |
-| Unjoins a waiting list for a specific event                                          | Event               |
-| Register for an event                                                                | Event               |
-| Receives notification if chosen                                                      | Event, Notification |
-| Receives notification if not chosen                                                  | Event, Notification |
-| Opts in in receiving notifications                                                   | Notification        |
-| Opts out in receiving notifications                                                  | Notification        |
-| Accepts invitation                                                                   | Event               |
-| Declines invitation                                                                  | Event               |
-| Get a chance to be chosen from the waiting list if another user declines to register | Event               |
-
-# UserEditProfileActivity
-
-| Responsibilities                                                                                                             | Collaborators |
-| ---------------------------------------------------------------------------------------------------------------------------- | ------------- |
-| extends user class                                                                                                           | User          |
-| Updates user profile information for e.g. name, email and optional phone number                                              | User          |
-| Uploads a profile picture for personalization purposes                                                                       | User          |
-| Removes profile picture if desired                                                                                           | User          |
-| Default profile photo before user uploads an image is the first letter of their first name and first letter of their surname | User          |
-
-# Organizer
-
-| Responsibilities                                                                                               | Collaborators      |
-| -------------------------------------------------------------------------------------------------------------- | ------------------ |
-| extends user class                                                                                             | User               |
-| Create a new event                                                                                             | Event              |
-| Store hash data of QR Code in database                                                                         | Event              |
-| Generate a unique QR Code for the event they create                                                            | Event              |
-| View list of entrants joined in their event created                                                            | Event              |
-| View list of all chosen entrants invited to apply                                                              | Event              |
-| View a list of all cancelled entrants                                                                          | Event              |
-| View list of entrants who registered                                                                           | Event              |
-| View a list of entrants who declined to register                                                               | Event              |
-| Sends notifications to all entrants in waiting list                                                            | User               |
-| Sends a notification to all selected entrants                                                                  | User, Notification |
-| Sends a notification to all cancelled entrants                                                                 | User, Notification |
-| Views a map to see where entrants joined the event waiting list from                                           | Event              |
-| Option to limit the number of entrants to an event they created                                                | Event              |
-| Upload a poster for their created event                                                                        | Event              |
-| Update poster                                                                                                  | Event              |
-| Sends notifications to chosen entrants who registered for their events                                         | User               |
-| Set the system to sample a specified number of atendees to regsiter for the event                              | User               |
-| Draw replacement applicant from pooling system when the previous applicant who was chosen declines to register | User               |
-| Create facility profile                                                                                        | Facility           |
-| Manage facility profile                                                                                        | Facility           |
+| Responsibilities                                                                                                                          | Collaborators                                                                         |
+| ----------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| \- Displays a list of entrants registered in an event<br>- Fetches event details from database<br>- Allows organizer to finalize an event | WaitlistAdapter, Database, User Entrant, Event, Organizer, EventOptionsDialogFragment |
 
 # Admin
 
-| Responsibilities                                        | Collaborators                    |
-| ------------------------------------------------------- | -------------------------------- |
-| extends user class                                      | User                             |
-| Create a terms and conditions agreement to users        | User                             |
-| Remove events                                           | Event, Organizer                 |
-| Remove profiles                                         | User                             |
-| Remove images                                           | User                             |
-| Remove hashed QR Code data                              | Event, Organizer, User           |
-| Browse events                                           | Event                            |
-| Browse user profiles                                    | User                             |
-| Browse images                                           | User, Event                      |
-| Browse Facilities                                       | Facility                         |
-| Remove facilities that violate app terms and conditions | User, Event, Organizer, Facility |
+| Responsibilities                                          | Collaborators                                                        |
+| --------------------------------------------------------- | -------------------------------------------------------------------- |
+| Extends User class                                        | User                                                                 |
+| Uses device ID to allow admin privileges through database | Database                                                             |
+| Browse QR codes for every event created in the app        | AdminQRActivity                                                      |
+| Browse all facilities created by organizers               | Event, Organizer, Facility, AdminFacilityActivity                    |
+| Browse all events created in the app                      | Event, Organizer, AdminActivity                                      |
+| Browse all images uploaded in the app                     | Event, Facility, User, ProfileActivity, AdminImagesActivity          |
+| Browse all users registered in the app                    | Event, User, Entrant, Organizer, ProfileActivity, AdminUsersActivity |
+
+# ConcreteEvent
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Extends Event    | Event         |
+
+# Database
+
+| Responsibilities                   | Collaborators                            |
+| ---------------------------------- | ---------------------------------------- |
+| Add admin to database              | Admin                                    |
+| Add users to database              | User                                     |
+| Add events to database             | Event                                    |
+| Add organizers to database         | Organizer                                |
+| Remove admin permissions           | Admin                                    |
+| Remove users                       | User, Admin, AdminUsersActivity          |
+| Remove Organizers                  | Organizer, Admin, AdminActivity          |
+| Remove Events                      | Event, Admin, AdminActivity              |
+| Add QR Code                        | Event, Organizer                         |
+| Remove QR Code                     | Event, Admin, AdminQRActivity            |
+| Query Users                        | User                                     |
+| Query Admins                       | Admins                                   |
+| Query Organizers                   | Organizer                                |
+| Query Events                       | Events                                   |
+| Add Facilities to database         | Facility                                 |
+| Remove facilities to database      | Facility, Admin, AdminFacilitiesActivity |
+| Query Facilities                   | Facility, Organizer                      |
+| Add entrant to map                 | User                                     |
+| Remove entrant in map              | User                                     |
+| Adds entrants to waiting list      | User, WaitlistAdapter                    |
+| Removes entrants from waiting list | User, WaitlistAdapter, Organizer, Admin  |
+
+# Entrant
+
+| Responsibilities                                                              | Collaborators                         |
+| ----------------------------------------------------------------------------- | ------------------------------------- |
+| Scans QR Code of an Event                                                     | User, Event, QRHelpFragment           |
+| Receives notification from Organizer regarding events they have registered in | Notification, Event, Organizer        |
+| Inputs personal information prior to scanning QR Code of an event             | ProfileActivity, User                 |
+| Receives notification when chosen to participate to an event                  | Notification, Event, WaitlistFragment |
+| Uploads image as their profile photo from their device's camera roll          | PhotoPicker, ProfileActivity          |
+| Saves personal information to their profile                                   | ProfileActivity, Database             |
 
 # Event
 
-| Responsibilities                                   | Collaborators       |
-| -------------------------------------------------- | ------------------- |
-| Store event name                                   | Organizer, Facility |
-| Store event location                               | Organizer, Facility |
-| Store event date                                   | Organizer, Facility |
-| Store event description                            | Organizer           |
-| Store days left to register                        | Organizer           |
-| Store unique QR code for the event                 | Organizer           |
-| Manages random raffle to pick users who registered | User                |
-|                                                    |                     |
-
-# EventEditActivity
-
-| Responsibilities                        | Collaborators   |
-| --------------------------------------- | --------------- |
-| extends event class                     | Event           |
-| Edit event name                         | Event           |
-| Edit event location                     | Event, Facility |
-| Edit event date                         | Event           |
-| Edit event description                  | Event           |
-| Edit duration for days left to register | Event           |
-
-# DatabaseFirestore
-
-| Responsibilities              | Collaborators |
-| ----------------------------- | ------------- |
-| Add admin to database         | Admin         |
-| Add users to database         | User          |
-| Add events to database        | Event         |
-| Add organizers to database    | Organizer     |
-| Remove admin permissions      | Admin         |
-| Remove users                  | User          |
-| Remove Organizers             | Organizer     |
-| Remove Events                 | Event         |
-| Add QR Code                   | Event         |
-| Remove QR Code                | Event         |
-| Query Users                   | User          |
-| Query Admins                  | Admins        |
-| Query Organizers              | Organizer     |
-| Query Events                  | Events        |
-| Add Facilities to database    | Facility      |
-| Remove facilities to database | Facility      |
-| Query Facilities              | Facility      |
-
-# Notification
-
-| Responsibilities                                            | Collaborators                 |
-| ----------------------------------------------------------- | ----------------------------- |
-| Notify entrants about the event they registered             | User, Event, Admin            |
-| Send notification to Organizers when event capacity is full | Event, Organizer              |
-| Notify users new events                                     | User, Event                   |
-| Notify users for modified event information                 | User, Event, Organizer, Admin |
-| Notify users when event is finished                         | User, Event                   |
-| Notify users changes in facility information                | Facility, Organizer, Admin   |
+| Responsibilities                                   | Collaborators          |
+| -------------------------------------------------- | ---------------------- |
+| Store event name                                   | Organizer, Facility    |
+| Store event location                               | Organizer, Facility    |
+| Store event date                                   | Organizer, Facility    |
+| Store event description                            | Organizer              |
+| Store days left to register                        | Organizer              |
+| Store unique QR code for the event                 | Organizer              |
+| Manages random raffle to pick users who registered | User                   |
+| Sends notification to winners                      | User, Notification     |
+| Store event banner                                 | PhotoPicker, Organizer |
+| Adds users to waitlist                             | User, Entrant          |
+| Removes users from waitlist                        | Organizer, Admin       |
 
 # Facility
 
-| Responsibilities                   | Collaborators                       |
-| ---------------------------------- | ----------------------------------- |
-| Store name of a facility           | Event, Organizer, DatabaseFireStore |
-| Store address of a facility        | Event, Organizer, DatabaseFireStore |
-| Store capacity of a facility       | Event, Organizer, DatabaseFirestore |
-| Validates no duplicated facilities | Organizer, DatabaseFirestore        |
+| Responsibilities                   | Collaborators              |
+| ---------------------------------- | -------------------------- |
+| Store name of a facility           | Event, Organizer, Database |
+| Store address of a facility        | Event, Organizer, Database |
+| Store capacity of a facility       | Event, Organizer, Database |
+| Validates no duplicated facilities | Event, Organizer, Database |
+
+# Notification
+
+| Responsibilities                                                     | Collaborators                                                                            |
+| -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| Sends a notification to users regarding events they're registered in | Users, NotificationSenderFragment, MyFirebaseMessagingService                            |
+| Sends a notification to organizers regarding admin event management  | NotificationSenderFragment, Admin, Database, MyFirebaseMessagingService, Organizer, User |
+| Sends a notification to users regarding admin users management       | NotificationSenderFragment, Admin, Database, MyFirebaseMessagingService, Organizer, User |
+
+# Organizer
+
+| Responsibilities                                                                                               | Collaborators                                                              |
+| -------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| extends user class                                                                                             | User                                                                       |
+| Create a new event                                                                                             | Event                                                                      |
+| Store hash data of QR Code in database                                                                         | Event                                                                      |
+| Generate a unique QR Code for the event they create                                                            | Event                                                                      |
+| View list of entrants joined in their event created                                                            | Event                                                                      |
+| View list of all chosen entrants invited to apply                                                              | Event                                                                      |
+| View a list of all cancelled entrants                                                                          | Event                                                                      |
+| View list of entrants who registered                                                                           | Event                                                                      |
+| View a list of entrants who declined to register                                                               | Event                                                                      |
+| Sends notifications to all entrants in waiting list                                                            | User                                                                       |
+| Sends a notification to all selected entrants                                                                  | User, Notification, MyFirebaseMessagingService                             |
+| Sends a notification to all cancelled entrants                                                                 | User, Notification, MyFirebaseMessagingService                             |
+| Views a map to see where entrants joined the event waiting list from                                           | Event                                                                      |
+| Option to limit the number of entrants to an event they created                                                | Event                                                                      |
+| Upload a poster for their created event                                                                        | Event                                                                      |
+| Sends notifications to chosen entrants who registered for their events                                         | User, Notification, MyFirebaseMessagingService, EventOptionsDialogFragment |
+| Set the system to sample a specified number of atendees to regsiter for the event                              | User, Entrant, EventOptionsDialogFragment                                  |
+| Draw replacement applicant from pooling system when the previous applicant who was chosen declines to register | User, Entrant, EventOptionsDialogFragment                                  |
+| Create facility profile                                                                                        | Facility                                                                   |
+| Manage facility profile                                                                                        | Facility                                                                   |
+| Generates QR Code for the event created                                                                        | QRCodeUtil, QRHelpFragment                                                 |
+| View Map of Entrants                                                                                           | Event, Entrant, Users, MarkedMapFragment                                   |
+
+# SerialBitmap
+
+| Responsibilities               | Collaborators |
+| ------------------------------ | ------------- |
+| Modifies Bitmap to be passable | Serializable  |
+| Implements Serializable        | Serializable  |
+
+# User
+
+| Responsibilities                                      | Collaborators             |
+| ----------------------------------------------------- | ------------------------- |
+| Provides a template for Admin, Entrant and Organizer  | Admin, Entrant, Organizer |
+| Stores information about admin, entrant and organizer | Admin, Entrant, Organizer |
+
+# MyFirebaseMessagingService
+
+| Responsibilities                        | Collaborators                                                      |
+| --------------------------------------- | ------------------------------------------------------------------ |
+| Sends notification channels to deviceID | User, Entrant, Organizer, Notification, NotificationSenderFragment |
+
+# PfpClickPopupFragment
+
+| Responsibilities                                                                  | Collaborators  |
+| --------------------------------------------------------------------------------- | -------------- |
+| Allows to determine which actions do depending on the object that instantiates it | DialogFragment |
+| Extends DialogFragment                                                            | DialogFragment |
+
+# ProfileFragment
+
+| Responsibilities                                  | Collaborators                      |
+| ------------------------------------------------- | ---------------------------------- |
+| Displays user details                             | User, ProfileActivity              |
+| Displays user profile photo                       | User, ProfileActivity              |
+| Displays button for admin to switch to admin view | User, Admin, ProfileActivity       |
+| Allows user to change profile photo               | User, ProfileActivity, PhotoPicker |
+
+# QRCodeUtil
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+|                  |               |
+
+# QRHelpFragment
+
+| Responsibilities               | Collaborators |
+| ------------------------------ | ------------- |
+| Generates QR Code for event    | QRActivity    |
+| Hashes text relating to events | QRActivity    |
+
+# AdminActivity
+
+| Responsibilities                | Collaborators                                            |
+| ------------------------------- | -------------------------------------------------------- |
+| Allows admin to remove an event | AdminEventArrayAdapter, Event, Database, WaitlistAdapter |
+
+# AdminFacilitiesActivity
+
+| Responsibilities                  | Collaborators                                                                  |
+| --------------------------------- | ------------------------------------------------------------------------------ |
+| Allows admin to remove facilities | AdminEventArrayAdapter, Event, Database, Facility, AdminFacilitiesArrayAdapter |
+
+# AdminImagesActivity
+
+| Responsibilities                                      | Collaborators                                                                                                                |
+| ----------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Allows admin to remove any images uploaded in the app | AdminEventArrayAdapter, Event, Database, Facility, AdminFacilitiesArrayAdapter, AdminImagesAdapter, User, Entrant, Organizer |
+
+# AdminQRActivity
+
+| Responsibilities                                       | Collaborators                                                     |
+| ------------------------------------------------------ | ----------------------------------------------------------------- |
+| Allows admin to remove any QR Code uploaded in the app | AdminEventArrayAdapter, Event, Database, User, Entrant, Organizer |
+
+# AdminUsersActivity
+
+| Responsibilities                        | Collaborators                                                                                                                |
+| --------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Allows admin to remove users in the app | AdminEventArrayAdapter, Event, Database, Facility, AdminFacilitiesArrayAdapter, AdminImagesAdapter, User, Entrant, Organizer |
+
+# FocusOverlayView
+
+| Responsibilities                      | Collaborators          |
+| ------------------------------------- | ---------------------- |
+| Helps device camera to detect QR Code | QRActivity, QRCodeUtil |
+
+# MainActivity
+
+| Responsibilities                                                                  | Collaborators                                                     |
+| --------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| extends AppCompatActivity                                                         | AppCompatActivity                                                 |
+| Sets up navigation bar                                                            | User                                                              |
+| Establishes a listener for item selection occurrences within BottomNavigationView | User                                                              |
+| Manages UI for user                                                               | User, ProfileActivity, EventArrayAdapter, QRActivity, PhotoPicker |
+
+# ProfileActivity
+
+| Responsibilities                                                               | Collaborators                  |
+| ------------------------------------------------------------------------------ | ------------------------------ |
+| Takes input of user details                                                    | User                           |
+| Allows user to save their contact information                                  | User                           |
+| Allows users to enable notifications                                           | Notification, Organizer, Admin |
+| Allows users to disable notifications                                          | Notification, Organizer, Admin |
+| Enables Admin to switch to admin view with a button                            | Admin                          |
+| Displays a profile photo customized to the user                                | User                           |
+| Allows user to upload a personal profile photo from their device's camera roll | User, Photopicker              |
+
+# QRActivity
+
+| Responsibilities                                     | Collaborators                               |
+| ---------------------------------------------------- | ------------------------------------------- |
+| Manages QR Code Scanning Functionality               | FocusOverlayView                            |
+| Handles navigation on the app after scanning QR Code | MainActivity, EventArrayAdapter, QRCodeUtil |
+
+# SlideshowActivity
+
+| Responsibilities                                            | Collaborators     |
+| ----------------------------------------------------------- | ----------------- |
+| Sets up layout for user to view instructions of QR Scanning | SlidePagerAdapter |
+
+# WelcomeActivity
+
+| Responsibilities                             | Collaborators |
+| -------------------------------------------- | ------------- |
+| Displays a welcome screen when the app opens | User          |
+| Displays navigation bar for users            | User          |
+
+# ActivityManager
+
+| Responsibilities                                            | Collaborators                                                                                                                                                       |
+| ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Manages the current activity active on the app              | WelcomeActivity, AdminActivity, AdminFacilitiesActivity, AdminImagesActivity, AdminQRActivity, AdminUsersActivity, SlideshowActivity, MainActivity, ProfileActivity |
+| Provides access to currently active activity on the app     | WelcomeActivity, AdminActivity, AdminFacilitiesActivity, AdminImagesActivity, AdminQRActivity, AdminUsersActivity, SlideshowActivity, MainActivity, ProfileActivity |
+| Tracks active activity throughout the lifecycle of the app  | WelcomeActivity, AdminActivity, AdminFacilitiesActivity, AdminImagesActivity, AdminQRActivity, AdminUsersActivity, SlideshowActivity, MainActivity, ProfileActivity |
+| Allows non-fragment class to get current activity           | WelcomeActivity, AdminActivity, AdminFacilitiesActivity, AdminImagesActivity, AdminQRActivity, AdminUsersActivity, SlideshowActivity, MainActivity, ProfileActivity |
+| Allows non-activty class to get current activity            | WelcomeActivity, AdminActivity, AdminFacilitiesActivity, AdminImagesActivity, AdminQRActivity, AdminUsersActivity, SlideshowActivity, MainActivity, ProfileActivity |
+| Allows non-fragment class to interact with current activity | WelcomeActivity, AdminActivity, AdminFacilitiesActivity, AdminImagesActivity, AdminQRActivity, AdminUsersActivity, SlideshowActivity, MainActivity, ProfileActivity |
+| Allows non-activity class to interact with current activity | WelcomeActivity, AdminActivity, AdminFacilitiesActivity, AdminImagesActivity, AdminQRActivity, AdminUsersActivity, SlideshowActivity, MainActivity, ProfileActivity |
+
+# App
+
+| Responsibilities                                           | Collaborators   |
+| ---------------------------------------------------------- | --------------- |
+| Stores global variables constant across the whole app      | ActivityManager |
+| Maintains up-to-date reference to current running activity | ActivityManager |
+
+# EmptyFragmentActivity
+
+| Responsibilities                                    | Collaborators            |
+| --------------------------------------------------- | ------------------------ |
+| Displays when it's the user's first time on the app | User                     |
+| Allows new users to be organizers                   | User, Entrant, Organizer |
 
