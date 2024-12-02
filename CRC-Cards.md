@@ -96,10 +96,6 @@
 | Retrieves event details                  | Entrant, Event, EventDetailsAdapter, EventsFragment, EventDetailsDialogFragment |
 | Displays entrant's event options         | Entrant, Event, EventDetailsAdapter, EventsFragment, EventDetailsDialogFragment |
 
----
-
-everything above as of dec 1 22:26
-
 # EventDetailsDialogFragment
 
 | Responsibilities                                                | Collaborators                                                                           |
