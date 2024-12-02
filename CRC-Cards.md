@@ -1,3 +1,5 @@
+# CRC Part 4
+
 # AdminEventArrayAdapter
 
 | Responsibilities                                                                  | Collaborators                  |
@@ -130,9 +132,9 @@ everything above as of dec 1 22:26
 
 # CreateEventFragment
 
-| Responsibilities                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | Collaborators                                                                                                                              |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| \- Creates a new event<br>- displays UI for the organizer to input event data<br>- Allows entrant to become an organizer<br>- Allows organizer input of an event name<br>- Allows organizer to input event date<br>- Allows organizer to input event description<br>- Allows organizer to input spots available<br>- Allows organizer to input waitlist capacity<br>- Allows organizer to input when registration opens<br>- Allows organizer to input when registration closes<br>- Allows organizer to input event price<br>- Allows organizer to input event start date<br>- Allows organizer to input event end date<br>- Allows organizer to upload event image from their camera roll | Entrant, Organizer, PhotoPicker, Database, Event, EventEditFragment, EventDetailsFragment, EventOptionsDialogFragment, EmptyEventsFragment |
+| Responsibilities                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | Collaborators                                                                                                                                           |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| \- Creates a new event<br>- displays UI for the organizer to input event data<br>- Allows entrant to become an organizer<br>- Allows organizer input of an event name<br>- Allows organizer to input event date<br>- Allows organizer to input event description<br>- Allows organizer to input spots available<br>- Allows organizer to input waitlist capacity<br>- Allows organizer to input when registration opens<br>- Allows organizer to input when registration closes<br>- Allows organizer to input event price<br>- Allows organizer to input event start date<br>- Allows organizer to input event end date<br>- Allows organizer to upload event image from their camera roll | Entrant<br>Organizer<br>PhotoPicker<br>Database<br>Event<br>EventEditFragment<br>EventDetailsFragment<br>EventOptionsDialogFragment EmptyEventsFragment |
 
 # EventOptionsDialogFragment
 
@@ -193,12 +195,6 @@ everything above as of dec 1 22:26
 | Browse all events created in the app                      | Event, Organizer, AdminActivity                                      |
 | Browse all images uploaded in the app                     | Event, Facility, User, ProfileActivity, AdminImagesActivity          |
 | Browse all users registered in the app                    | Event, User, Entrant, Organizer, ProfileActivity, AdminUsersActivity |
-
-# ConcreteEvent
-
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Extends Event    | Event         |
 
 # Database
 
@@ -335,46 +331,46 @@ everything above as of dec 1 22:26
 
 # QRCodeUtil
 
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-|                  |               |
-
-# QRHelpFragment
-
 | Responsibilities               | Collaborators |
 | ------------------------------ | ------------- |
 | Generates QR Code for event    | QRActivity    |
 | Hashes text relating to events | QRActivity    |
 
+# QRHelpFragment
+
+| Responsibilities                                           | Collaborators |
+| ---------------------------------------------------------- | ------------- |
+| Provides instructions to user relating to QR code scanning | QRActivity    |
+
 # AdminActivity
 
-| Responsibilities                | Collaborators                                            |
-| ------------------------------- | -------------------------------------------------------- |
-| Allows admin to remove an event | AdminEventArrayAdapter, Event, Database, WaitlistAdapter |
+| Responsibilities                | Collaborators                                                  |
+| ------------------------------- | -------------------------------------------------------------- |
+| Allows admin to remove an event | AdminEventArrayAdapter<br>Event<br>Database<br>WaitlistAdapter |
 
 # AdminFacilitiesActivity
 
-| Responsibilities                  | Collaborators                                                                  |
-| --------------------------------- | ------------------------------------------------------------------------------ |
-| Allows admin to remove facilities | AdminEventArrayAdapter, Event, Database, Facility, AdminFacilitiesArrayAdapter |
+| Responsibilities                  | Collaborators                                                                          |
+| --------------------------------- | -------------------------------------------------------------------------------------- |
+| Allows admin to remove facilities | AdminEventArrayAdapter<br>Event<br>Database<br>Facility<br>AdminFacilitiesArrayAdapter |
 
 # AdminImagesActivity
 
-| Responsibilities                                      | Collaborators                                                                                                                |
-| ----------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| Allows admin to remove any images uploaded in the app | AdminEventArrayAdapter, Event, Database, Facility, AdminFacilitiesArrayAdapter, AdminImagesAdapter, User, Entrant, Organizer |
+| Responsibilities                                      | Collaborators                                                                                                                                |
+| ----------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Allows admin to remove any images uploaded in the app | AdminEventArrayAdapter<br>Event<br>Database<br>Facility<br>AdminFacilitiesArrayAdapter<br>AdminImagesAdapter<br>User<br>Entrant<br>Organizer |
 
 # AdminQRActivity
 
-| Responsibilities                                       | Collaborators                                                     |
-| ------------------------------------------------------ | ----------------------------------------------------------------- |
-| Allows admin to remove any QR Code uploaded in the app | AdminEventArrayAdapter, Event, Database, User, Entrant, Organizer |
+| Responsibilities                                       | Collaborators                                                               |
+| ------------------------------------------------------ | --------------------------------------------------------------------------- |
+| Allows admin to remove any QR Code uploaded in the app | AdminEventArrayAdapter<br>Event<br>Database<br>User<br>Entrant<br>Organizer |
 
 # AdminUsersActivity
 
-| Responsibilities                        | Collaborators                                                                                                                |
-| --------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| Allows admin to remove users in the app | AdminEventArrayAdapter, Event, Database, Facility, AdminFacilitiesArrayAdapter, AdminImagesAdapter, User, Entrant, Organizer |
+| Responsibilities                        | Collaborators                                                                                                                                |
+| --------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Allows admin to remove users in the app | AdminEventArrayAdapter<br>Event<br>Database<br>Facility<br>AdminFacilitiesArrayAdapter<br>AdminImagesAdapter<br>User<br>Entrant<br>Organizer |
 
 # FocusOverlayView
 
@@ -425,15 +421,9 @@ everything above as of dec 1 22:26
 
 # ActivityManager
 
-| Responsibilities                                            | Collaborators                                                                                                                                                       |
-| ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Manages the current activity active on the app              | WelcomeActivity, AdminActivity, AdminFacilitiesActivity, AdminImagesActivity, AdminQRActivity, AdminUsersActivity, SlideshowActivity, MainActivity, ProfileActivity |
-| Provides access to currently active activity on the app     | WelcomeActivity, AdminActivity, AdminFacilitiesActivity, AdminImagesActivity, AdminQRActivity, AdminUsersActivity, SlideshowActivity, MainActivity, ProfileActivity |
-| Tracks active activity throughout the lifecycle of the app  | WelcomeActivity, AdminActivity, AdminFacilitiesActivity, AdminImagesActivity, AdminQRActivity, AdminUsersActivity, SlideshowActivity, MainActivity, ProfileActivity |
-| Allows non-fragment class to get current activity           | WelcomeActivity, AdminActivity, AdminFacilitiesActivity, AdminImagesActivity, AdminQRActivity, AdminUsersActivity, SlideshowActivity, MainActivity, ProfileActivity |
-| Allows non-activty class to get current activity            | WelcomeActivity, AdminActivity, AdminFacilitiesActivity, AdminImagesActivity, AdminQRActivity, AdminUsersActivity, SlideshowActivity, MainActivity, ProfileActivity |
-| Allows non-fragment class to interact with current activity | WelcomeActivity, AdminActivity, AdminFacilitiesActivity, AdminImagesActivity, AdminQRActivity, AdminUsersActivity, SlideshowActivity, MainActivity, ProfileActivity |
-| Allows non-activity class to interact with current activity | WelcomeActivity, AdminActivity, AdminFacilitiesActivity, AdminImagesActivity, AdminQRActivity, AdminUsersActivity, SlideshowActivity, MainActivity, ProfileActivity |
+| Responsibilities                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | Collaborators                                                                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| \- Manages the current activity active on the app<br>- Provides access to currently active activity on the app<br>- Tracks active activity throughout the lifecycle of the app<br>- Allows non-fragment class to get current activity<br>- Allows non-fragment class to get current activity<br>- Allows non-activty class to get current activity<br>- Allows non-fragment class to interact with current activity<br>- Allows non-activity class to interact with current activity | WelcomeActivity<br>AdminActivity<br>AdminFacilitiesActivity<br>AdminImagesActivity<br>AdminQRActivity<br>AdminUsersActivity<br>SlideshowActivity<br>MainActivity<br>ProfileActivity<br>PhotoPicker |
 
 # App
 
