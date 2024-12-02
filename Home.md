@@ -27,6 +27,9 @@
 - [Sprint 1](https://github.com/orgs/CMPUT301F24trojan1/projects/1/views/7)
 - [Sprint 2](https://github.com/orgs/CMPUT301F24trojan1/projects/1/views/8)
 - [Sprint 3](https://github.com/orgs/CMPUT301F24trojan1/projects/1/views/9)
+- [Sprint 4](https://github.com/orgs/CMPUT301F24trojan1/projects/1/views/10)
+- [Sprint 5](https://github.com/orgs/CMPUT301F24trojan1/projects/1/views/11)
+- [Sprint 6](https://github.com/orgs/CMPUT301F24trojan1/projects/1/views/12)
 
 # Project Milestones
 
