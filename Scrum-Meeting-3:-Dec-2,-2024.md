@@ -9,7 +9,7 @@
 
 Location: Discord
 
-Time: 13:30
+Time: 14:30
 Duration: 10 minutes
 
 # What was Discussed
