@@ -1,5 +1,3 @@
-# CRC Part 4
-
 # AdminEventArrayAdapter
 
 | Responsibilities                                                                  | Collaborators                  |
