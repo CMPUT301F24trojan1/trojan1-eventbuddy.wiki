@@ -1,1 +1,1 @@
-[UML Diagram](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/blob/main/trojan1-eventbuddy_UMLDiagram.png)
+[UML Diagram (Part 3)](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/blob/main/trojan1-eventbuddy_UMLDiagram.png)
