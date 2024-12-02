@@ -47,7 +47,7 @@
    - [Organizer Flow](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/blob/main/Organizer%20Flow.png) based on TA feedback
    - [User Flow](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/blob/main/User%20Flow.png) based on TA feedback
    - [Javadocs](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/blob/main/doc/index.html)
-   - [UML Diagram](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/blob/main/trojan1-eventbuddy_UMLDiagram.png)
+   - [UML Diagram](https://github.com/CMPUT301F24trojan1/trojan1-eventbuddy/blob/main/trojan1-eventbuddy_UMLDiagram.png) Part 3 Submission
 
 
 
